@@ -30,8 +30,8 @@
 | Value | Meaning | Analytical Use |
 |-------|---------|----------------|
 | sale | Normal purchase (qty > 0, price > 0) | Include in gross revenue, LTV, product performance |
-| return | Customer return (qty < 0, price > 0) | Subtract from net revenue; track return rate |
-| cancelled | Invoice cancelled (InvoiceNo starts with C) | Exclude from revenue; cancellation analysis |
+| return | Customer return (qty < 0, price > 0) | Track separately if present; excluded from the final net revenue KPI |
+| cancelled | Invoice cancelled (InvoiceNo starts with C) | Exclude from gross sales; include signed value in net revenue |
 | zero_price | UnitPrice <= 0 (free items, errors) | Exclude from revenue; investigate separately |
 | adjustment | Other (qty = 0, etc.) | Review manually |
 | invalid_price | Missing UnitPrice | Data quality issue |
@@ -41,9 +41,9 @@
 
 ### Revenue Analysis
 - Gross sales: `TransactionType = 'sale'`
-- Net revenue: `sale + return` (returns have negative LineAmount)
-- Cancelled: Exclude entirely from revenue
-- Zero price: Exclude from revenue; keep for investigation
+- Net revenue: `sale + cancelled` using signed LineAmount
+- Cancelled: Reduce net revenue using negative LineAmount
+- Non-positive price: Exclude from net revenue; track separately
 
 ### Customer Segmentation
 - Filter `WHERE CustomerID IS NOT NULL`

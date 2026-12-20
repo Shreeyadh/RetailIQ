@@ -52,7 +52,7 @@
 | Gross sales | £10,642,110.80 |
 | Cancellation value | £-893,979.73 |
 | Zero-price line amounts | £-22,124.12 |
-| **Net revenue** | **£9,726,006.95** |
+| **All signed transaction amounts** | **£9,726,006.95** |
 | Reconciliation | Gross + Cancelled + Zero-price = Net ✅ |
 
 ### Missing Data Handling
@@ -72,7 +72,7 @@
   - Gross sales: £10,642,110.80
   - Cancellation value: £-893,979.73 (correctly reduces net revenue)
   - Zero-price line value: £-22,124.12
-  - Net revenue: £9,726,006.95 (Reconciled ✅)
+  - All signed transaction amounts: £9,726,006.95 (Reconciled ✅)
   - Indexes created: `InvoiceNo`, `StockCode`, `CustomerID`, `InvoiceDate`, `Country`
 
 ---
@@ -99,7 +99,7 @@ Original file `data/Online Retail.xlsx` was **not modified**.
 2. **Exact duplicates removed** (5,268) — All 8 standardized fields match; duplicates carry identical revenue so removal is safe.
 3. **Missing CustomerID retained** — Kept for revenue analysis; flagged via empty field. Customer segmentation must filter `WHERE CustomerID IS NOT NULL`.
 4. **Descriptions recovered** — Most common description per StockCode used for 1,344 missing rows; flagged.
-5. **Cancellations preserved** — 9,251 cancelled invoices kept with `TransactionType = cancelled`; excluded from net revenue.
+5. **Cancellations preserved** — Cancellation records retained with `TransactionType = cancelled`; negative LineAmount reduces net revenue.
 6. **Negative quantities preserved** — Classified as returns/cancelled, not deleted.
 7. **Zero/negative prices flagged** — `TransactionType = zero_price`; excluded from revenue.
 8. **Standardization** — Dates ISO 8601, CustomerID int, StockCode uppercase, Country title case, text trimmed.
