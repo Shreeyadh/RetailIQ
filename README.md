@@ -1,4 +1,4 @@
-\# RetailIQ — Retail Sales \& Business Intelligence
+﻿\# RetailIQ — Retail Sales \& Business Intelligence
 
 
 
@@ -11,29 +11,17 @@ An end-to-end data analytics project analysing UK online retail transactions to 
 
 
 | Metric | Result |
-
 |---|---:|
-
 | Original transaction records | 541,909 |
-
 | Cleaned transaction records | 536,641 |
-
 | Gross sales | £10.64 million |
-
 | Net revenue | £9.75 million |
-
 | Sales orders | 19,960 |
-
 | Identified customers | 4,372 |
-
 | Purchasing customers | 4,338 |
-
 | Repeat customers | 2,845 |
-
 | Repeat purchase rate | 65.58% |
-
 | Cancellation value | £893,979.73 |
-
 | Cancellation value rate | 8.40% |
 
 
@@ -213,4 +201,5 @@ Net revenue is defined as gross sales minus cancellation value, excluding other 
 
 
 The workbook contains an imported data model. Refreshing the source data may require updating the local CSV file path.
+
 
