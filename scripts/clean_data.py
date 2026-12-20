@@ -482,13 +482,7 @@ def main():
 
     # Requirements
     with open(REQUIREMENTS_FILE, 'w', encoding='utf-8') as f:
-        f.write("# RetailIQ Project Requirements\n\n")
-        f.write("## Python Packages\n")
-        f.write("openpyxl>=3.1.0\n\n")
-        f.write("## Python Version\n")
-        f.write("Python 3.10+\n\n")
-        f.write("## Installation\n")
-        f.write("```bash\npip install -r requirements.txt\n```\n")
+        f.write("openpyxl>=3.1.0\n")
 
     print("\n    Reports generated:")
     print(f"      - {CLEANING_REPORT}")
