@@ -162,5 +162,55 @@ Shreeya Dhakal
 
 
 
-LinkedIn: https://www.linkedin.com/in/shreeya-dhakal-5303b4195/
+LinkedIn: https://www.linkedin.com/in/shreeya-dhakal-5303b4195/ ## Excel Sales Analysis
+
+
+
+The Excel workbook complements the Power BI dashboard through Power Query, Data Model integration, PivotTables and PivotCharts.
+
+
+
+\### Analysis Included
+
+
+
+\- Monthly gross sales and cancellations
+
+\- Top 10 countries by net revenue
+
+\- Top 10 products by net revenue
+
+\- Revenue reconciliation against Power BI
+
+
+
+\### Key Findings
+
+
+
+\- Gross sales: £10,642,110.80
+
+\- Cancellation value: £893,979.73
+
+\- Net revenue: £9,748,131.07
+
+\- United Kingdom contributed approximately 84% of net revenue.
+
+\- Regency Cakestand 3 Tier generated £164,459.49 in net revenue.
+
+
+
+Net revenue is defined as gross sales minus cancellation value, excluding other transactions classified as zero\_price.
+
+
+
+\### Excel Workbook
+
+
+
+\[View Excel Analysis](dashboard/RetailIQ\_Excel.xlsx)
+
+
+
+The workbook contains an imported data model. Refreshing the source data may require updating the local CSV file path.
 
